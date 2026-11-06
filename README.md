@@ -2,9 +2,23 @@
 
 A calm, light-first, Notion Inspired theme for Obsidian, with light and dark modes. By Anthirayas.
 
-| Light | Dark |
-|---|---|
-| ![clean in light mode](screenshots/light.png) | ![clean in dark mode](screenshots/dark.png) |
+## Light & Dark 
+![clean in light mode](screenshots/light.png) 
+![clean in dark mode](screenshots/dark.png) 
+
+## Callouts and columns
+Two custom callouts: `[!blush]` (pink) and `[!sand]` (cream). Put your own emoji at the start of the title. Place them side by side with `[!columns]`:
+
+```markdown
+> [!columns]
+>> [!blush] 🌸 Title
+>> Text.
+>
+>> [!sand] ☀️ Title
+>> Text.
+```
+
+Columns collapse to one when narrower than about 240px each. See the known limits below for Live Preview.
 
 ## What you get
 
@@ -50,20 +64,6 @@ All colours and sizes are tokens at the top of `theme.css`, prefixed `--nc-`. Co
 - Heading gaps: `--nc-h-space-above`, `--nc-h-space-below`
 - Inline code colour: `--nc-code-text`. The classic Notion red is `#eb5757` (light) and `#ff8f8f` (dark).
 - Muted text: `--nc-text-muted` is about 3:1 on white, fine for icons and placeholders. Use `#787774` for text that needs stronger contrast.
-
-## Callouts and columns
-Two custom callouts: `[!blush]` (pink) and `[!sand]` (cream). Put your own emoji at the start of the title. Place them side by side with `[!columns]`:
-
-```markdown
-> [!columns]
->> [!blush] 🌸 Title
->> Text.
->
->> [!sand] ☀️ Title
->> Text.
-```
-
-Columns collapse to one when narrower than about 240px each. See the known limits below for Live Preview.
 
 ## Table styles
 - Default: Notion simple table (square grid, light header).
