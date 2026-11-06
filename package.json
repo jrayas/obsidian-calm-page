@@ -1,0 +1,17 @@
+{
+  "name": "clean",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A calm, light-first, Notion-style theme for Obsidian.",
+  "scripts": {
+    "lint": "stylelint \"theme.css\"",
+    "lint:strict": "stylelint \"theme.css\" --max-warnings 0"
+  },
+  "devDependencies": {
+    "stylelint": "^17.0.0",
+    "stylelint-config-obsidianmd": "^0.1.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
