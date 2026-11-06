@@ -348,16 +348,12 @@ body {
 .cm-s-obsidian .cm-link .cm-underline,
 .cm-s-obsidian span.cm-url {
     text-underline-offset: 2px;
-    /* stylelint-disable-next-line plugin/no-unsupported-browser-features -- supported in Obsidian's Electron; the config's browser data flags it as partial */
-    text-decoration-color: color-mix(in srgb, currentcolor 40%, transparent);
 }
 
 /* Strikethrough and italic details */
 .markdown-rendered del,
 .cm-s-obsidian .cm-strikethrough {
     color: var(--nc-text-muted);
-    /* stylelint-disable-next-line plugin/no-unsupported-browser-features -- supported in Obsidian's Electron; the config's browser data flags it as partial */
-    text-decoration-thickness: 1px;
 }
 
 .markdown-rendered em,
