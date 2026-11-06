@@ -2,9 +2,9 @@
 
 A calm, light-first, Notion Inspired theme for Obsidian, with light and dark modes. By Anthirayas.
 
-| Light | Dark |
-|---|---|
-| ![clean in light mode](screenshots/light.png) | ![clean in dark mode](screenshots/dark.png) |
+## Light & Dark 
+![clean in light mode](screenshots/light.png) 
+![clean in dark mode](screenshots/dark.png) 
 
 ## Callouts and columns
 Two custom callouts: `[!blush]` (pink) and `[!sand]` (cream). Put your own emoji at the start of the title. Place them side by side with `[!columns]`:
