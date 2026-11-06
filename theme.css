@@ -135,9 +135,9 @@ body {
     --nc-base-size: 16px;
     --nc-line-height: 1.65;
     --nc-p-spacing: 0.6em;
-    --nc-h1-size: 2.5em;
-    --nc-h2-size: 1.5em;
-    --nc-h3-size: 1.25em;
+    --nc-h1-size: 2em;
+    --nc-h2-size: 1.35em;
+    --nc-h3-size: 1.15em;
     --nc-h4-size: 1.05em;
     --nc-h-space-above: 1.6em;
     --nc-h-space-below: 0.35em;
