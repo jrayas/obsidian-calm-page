@@ -1,6 +1,6 @@
 # clean
 
-A calm, light-first, Notion-style theme for Obsidian, with light and dark modes. By Anthirayas.
+A calm, light-first, Notion Inspired theme for Obsidian, with light and dark modes. By Anthirayas.
 
 | Light | Dark |
 |---|---|
@@ -9,7 +9,7 @@ A calm, light-first, Notion-style theme for Obsidian, with light and dark modes.
 ## What you get
 
 - **Light and dark modes**, both fully defined from one set of `--nc-*` tokens.
-- **Notion-style page:** bold title, tight heading-to-body spacing, calm 720px reading column, soft underlined links (internal links in text colour, external in blue, unresolved dashed).
+- **Notion Inspired page:** bold title, tight heading-to-body spacing, calm 720px reading column, soft underlined links (internal links in text colour, external in blue, unresolved dashed).
 - **Soft inline code chips** and rounded code blocks with muted, readable syntax colours.
 - **Notion-style callouts:** borderless and rounded, plus two custom types, `[!blush]` (pink) and `[!sand]` (cream).
 - **Columns without a plugin:** put callouts inside `[!columns]` for two or three columns that collapse on narrow screens (works on Obsidian Mobile too).
