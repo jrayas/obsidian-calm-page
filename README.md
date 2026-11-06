@@ -23,16 +23,16 @@ Columns collapse to one when narrower than about 240px each. See the known limit
 ## What you get
 
 - **Light and dark modes**, both fully defined from one set of `--nc-*` tokens.
-- **Notion Inspired page:** bold title, tight heading-to-body spacing, calm 720px reading column, soft underlined links (internal links in text colour, external in blue, unresolved dashed).
+- **Notion Inspired page:** bold but modest title and headings (H1 2em, H2 1.35em, H3 1.15em), tight heading-to-body spacing, calm 720px reading column, soft underlined links (internal links in text colour, external in blue, unresolved dashed).
 - **Soft inline code chips** and rounded code blocks with muted, readable syntax colours.
 - **Notion-style callouts:** borderless and rounded, plus two custom types, `[!blush]` (pink) and `[!sand]` (cream).
 - **Columns without a plugin:** put callouts inside `[!columns]` for two or three columns that collapse on narrow screens (works on Obsidian Mobile too).
 - **Tables:** a Notion "simple table" (square 1px grid, light header, top-aligned cells, row hover, no zebra stripes) and an optional database look.
 - **Clean lists and tasks:** muted bullets, accent-coloured numbers, rounded checkboxes, struck-through done items.
-- **Flat sidebar and tabs:** 28px rounded file rows, no indent guides, quiet chevrons, flat tabs with a hairline outline on the active one.
+- **Flat sidebar and tabs:** soft rounded file highlights at Obsidian's default row size, no indent guides, quiet chevrons, flat tabs with a hairline outline on the active one.
 - **Quiet details:** highlights, `<kbd>` keys, tags as chips, embedded notes with a left bar, hover-only fold chevrons.
 - **Optional Notion colour palette:** `nc-red`, `nc-blue-bg` and so on, for coloured text and backgrounds.
-- **Obsidian defaults where they work best:** Properties, the command palette, search and inputs keep Obsidian's own look.
+- **Obsidian defaults where they work best:** Properties, the command palette, search, inputs and the file explorer's row size and spacing keep Obsidian's own layout.
 - **Small and offline:** one `theme.css` of about 30 KB, with no remote fonts, no JavaScript and no icon replacement. Passes `stylelint-config-obsidianmd` with zero warnings.
 
 ## Install
@@ -61,7 +61,9 @@ All colours and sizes are tokens at the top of `theme.css`, prefixed `--nc-`. Co
 
 - Content width: `--nc-content-width`
 - Text size and line height: `--nc-base-size`, `--nc-line-height`
+- Title and heading sizes: `--nc-h1-size` to `--nc-h4-size` (defaults 2em, 1.35em, 1.15em, 1.05em)
 - Heading gaps: `--nc-h-space-above`, `--nc-h-space-below`
+- Corner roundness: `--nc-radius` (rows, tabs, chips) and `--nc-radius-lg` (callouts)
 - Inline code colour: `--nc-code-text`. The classic Notion red is `#eb5757` (light) and `#ff8f8f` (dark).
 - Muted text: `--nc-text-muted` is about 3:1 on white, fine for icons and placeholders. Use `#787774` for text that needs stronger contrast.
 
