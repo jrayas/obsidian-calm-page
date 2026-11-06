@@ -1,10 +1,10 @@
 ---
-tags: [demo, theme, clean]
+tags: [demo, theme, calm-page]
 date: 2026-11-06
 status: draft
 ---
 
-# Clean theme demo
+# Calm Page demo
 
 > [!columns]
 >> [!blush] 🌸 Make space for calm.

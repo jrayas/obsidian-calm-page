@@ -1,10 +1,10 @@
-# clean
+# Calm Page
 
 A calm, light-first, Notion Inspired theme for Obsidian, with light and dark modes. By Anthirayas.
 
 ## Light & Dark 
-![clean in light mode](screenshots/light.png) 
-![clean in dark mode](screenshots/dark.png) 
+![Calm Page in light mode](screenshots/light.png) 
+![Calm Page in dark mode](screenshots/dark.png) 
 
 ## Callouts and columns
 Two custom callouts: `[!blush]` (pink) and `[!sand]` (cream). Put your own emoji at the start of the title. Place them side by side with `[!columns]`:
@@ -38,15 +38,15 @@ Columns collapse to one when narrower than about 240px each. See the known limit
 ## Install
 
 ### As a theme
-Copy `manifest.json` and `theme.css` into `<vault>/.obsidian/themes/clean/` (the folder name must be exactly `clean`), then choose it under Settings, Appearance, Themes.
+Copy `manifest.json` and `theme.css` into `<vault>/.obsidian/themes/Calm Page/` (the folder name must be exactly `Calm Page`), then choose it under Settings, Appearance, Themes.
 
-- Mac: `~/Documents/MyVault/.obsidian/themes/clean/`
-- Windows: `C:\Users\<name>\Documents\MyVault\.obsidian\themes\clean\`
+- Mac: `~/Documents/MyVault/.obsidian/themes/Calm Page/`
+- Windows: `C:\Users\<name>\Documents\MyVault\.obsidian\themes\Calm Page\`
 
 `.obsidian` is a hidden folder: press Cmd+Shift+. on Mac, or turn on "Show hidden items" in Explorer on Windows.
 
 ### As a snippet
-Copy only `theme.css` to `<vault>/.obsidian/snippets/clean.css`, then Settings, Appearance, CSS snippets, reload, and toggle it on.
+Copy only `theme.css` to `<vault>/.obsidian/snippets/calm-page.css`, then Settings, Appearance, CSS snippets, reload, and toggle it on.
 
 ### Recommended settings
 - Editor: turn on "Readable line length".
