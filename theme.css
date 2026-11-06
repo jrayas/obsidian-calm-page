@@ -571,7 +571,6 @@ body {
 
 body {
     --nav-indentation-guide-width: 0;
-    --nav-item-size: 14px;
     --nav-item-color: var(--nc-text);
     --nav-item-color-hover: var(--nc-text);
     --nav-item-color-active: var(--nc-text);
@@ -583,7 +582,6 @@ body {
     --nav-item-weight-hover: 400;
     --nav-item-weight-active: 500;
     --nav-item-white-space: nowrap;
-    --nav-item-padding: 0 8px 0 22px;
     --nav-collapse-icon-color: var(--nc-text-muted);
     --nav-collapse-icon-color-collapsed: var(--nc-text-muted);
     --nav-heading-color: var(--nc-text-muted);
@@ -594,14 +592,9 @@ body {
     --nav-heading-weight-hover: 500;
 }
 
-.workspace-leaf-content[data-type="file-explorer"] .nav-files-container {
-    padding-inline: 8px;
-}
-
-/* Row height, radius and soft text weight on the explorer rows */
+/* Rounded rows. Size, padding and indent stay at Obsidian's defaults so the highlight lines up. */
 .nav-file-title,
 .nav-folder-title {
-    min-height: var(--nc-row-height);
     border-radius: var(--nc-radius);
     transition: background-color var(--nc-transition);
 }
@@ -725,17 +718,17 @@ body {
 }
 
 /* Outline, backlinks and outgoing links rows */
-.tree-item-self {
+.mod-right-split .tree-item-self {
     min-height: 24px;
     border-radius: var(--nc-radius);
     transition: background-color var(--nc-transition);
 }
 
-.tree-item-self:hover {
+.mod-right-split .tree-item-self:hover {
     background-color: var(--nc-hover);
 }
 
-.tree-item-self.is-active .tree-item-inner {
+.mod-right-split .tree-item-self.is-active .tree-item-inner {
     color: var(--nc-text);
 }
 
