@@ -23,7 +23,7 @@ Columns collapse to one when narrower than about 240px each. See the known limit
 ## What you get
 
 - **Light and dark modes**, both fully defined from one set of `--nc-*` tokens.
-- **Notion Inspired page:** bold but modest title and headings (H1 2em, H2 1.35em, H3 1.15em), tight heading-to-body spacing, calm 720px reading column, soft underlined links (internal links in text colour, external in blue, unresolved dashed).
+- **Notion Inspired page:** serif title and headings with a sans body, on the Claude Doc type scale (H1 32px, H2 22px, H3 18px, H4 16px bold sans, body 16px on a 24px line), tight heading-to-body spacing, calm 720px reading column, soft underlined links (internal links in text colour, external in blue, unresolved dashed).
 - **Soft inline code chips** and rounded code blocks with muted, readable syntax colours.
 - **Notion-style callouts:** borderless and rounded, plus two custom types, `[!blush]` (pink) and `[!sand]` (cream).
 - **Columns without a plugin:** put callouts inside `[!columns]` for two or three columns that collapse on narrow screens (works on Obsidian Mobile too).
@@ -33,7 +33,7 @@ Columns collapse to one when narrower than about 240px each. See the known limit
 - **Quiet details:** highlights, `<kbd>` keys, tags as chips, embedded notes with a left bar, hover-only fold chevrons.
 - **Optional Notion colour palette:** `nc-red`, `nc-blue-bg` and so on, for coloured text and backgrounds.
 - **Obsidian defaults where they work best:** Properties, the command palette, search, inputs and the file explorer's row size and spacing keep Obsidian's own layout.
-- **Small and offline:** one `theme.css` of about 30 KB, with no remote fonts, no JavaScript and no icon replacement. Passes `stylelint-config-obsidianmd` with zero warnings.
+- **Small and offline:** one `theme.css` of about 30 KB, with no remote fonts, no JavaScript and no icon replacement. Custom fonts are optional and load from your vault through a font plugin. Passes `stylelint-config-obsidianmd` with zero warnings.
 
 ## Install
 
@@ -53,15 +53,34 @@ Copy only `theme.css` to `<vault>/.obsidian/snippets/calm-page.css`, then Settin
 - Appearance: base theme "Adapt to system" (or Light or Dark).
 - Leave "Show inline title" off if your notes already start with an H1 (or uncomment the clutter-removal block at the end of `theme.css`).
 
-## Font
-The theme uses `Inter` if installed, then falls back to the system font (SF Pro on Mac, Segoe UI on Windows). Nothing is loaded from the internet. To install Inter locally, download it from rsms.me/inter on Mac or Windows.
+## Fonts
+Headings H1–H3 (and the inline title) use a serif, everything else a sans, and code a monospace. The theme loads nothing from the internet, so each font list falls back in order:
+
+| Role | Mac | Other devices (when loaded) | Fallback |
+| --- | --- | --- | --- |
+| Headings | New York on iPhone and iPad only; Obsidian desktop on Mac skips it | Gambetta | Georgia |
+| Body and interface | SF Pro | Public Sans | Segoe UI, Roboto |
+| Code | SF Mono | — | Menlo, Consolas |
+
+Without any extra setup you get the system fonts. To use Gambetta and Public Sans on every device (Windows, Android, and headings on Mac too), load them with a font plugin:
+
+1. Download the fonts: Gambetta from fontshare.com (use the two variable files, `Gambetta-Variable.woff2` and `Gambetta-VariableItalic.woff2`) and Public Sans from Google Fonts.
+2. Put the font files in a `fonts` folder at the root of your vault.
+   - Mac: `~/Documents/MyVault/fonts/`
+   - Windows: `C:\Users\<name>\Documents\MyVault\fonts\`
+3. Install a font plugin from Settings, Community plugins, for example **Local Fonts** (separate fonts for text, interface, headings and code) or **Custom Font Loader**.
+4. In the plugin, assign Gambetta to headings and Public Sans to text and interface (Local Fonts has a slot for each). If the theme's fonts still show, turn on the plugin's hard override.
+
+Check each font's licence before sharing your vault: Gambetta uses the ITF Free Font License, Public Sans the SIL Open Font License.
 
 ## Tweaking
 All colours and sizes are tokens at the top of `theme.css`, prefixed `--nc-`. Common changes:
 
 - Content width: `--nc-content-width`
 - Text size and line height: `--nc-base-size`, `--nc-line-height`
-- Title and heading sizes: `--nc-h1-size` to `--nc-h4-size` (defaults 2em, 1.35em, 1.15em, 1.05em)
+- Title and heading sizes: `--nc-h1-size` to `--nc-h4-size` (defaults 2em, 1.375em, 1.125em, 1em: 32, 22, 18 and 16px at the 16px base)
+- Heading font: `--nc-font-heading`
+- Table and code text: `--nc-table-size` (0.9375em, 15px) and `--nc-code-size` (0.9em)
 - Heading gaps: `--nc-h-space-above`, `--nc-h-space-below`
 - Corner roundness: `--nc-radius` (rows, tabs, chips) and `--nc-radius-lg` (callouts)
 - Inline code colour: `--nc-code-text`. The classic Notion red is `#eb5757` (light) and `#ff8f8f` (dark).

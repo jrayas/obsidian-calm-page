@@ -133,17 +133,19 @@ body.theme-dark {
 body {
     --nc-content-width: 720px;
     --nc-base-size: 16px;
-    --nc-line-height: 1.65;
+    --nc-line-height: 1.5;
     --nc-p-spacing: 0.6em;
     --nc-h1-size: 2em;
-    --nc-h2-size: 1.35em;
-    --nc-h3-size: 1.15em;
-    --nc-h4-size: 1.05em;
+    --nc-h2-size: 1.375em;
+    --nc-h3-size: 1.125em;
+    --nc-h4-size: 1em;
     --nc-h-space-above: 1.6em;
     --nc-h-space-below: 0.35em;
     --nc-radius: 6px;
     --nc-radius-lg: 10px;
     --nc-row-height: 28px;
+    --nc-table-size: 0.9375em;
+    --nc-code-size: 0.9em;
     --nc-transition: 120ms ease;
 }
 
@@ -152,10 +154,12 @@ body {
    ========================================================================== */
 
 body {
-    /* Fonts: system fallbacks only, nothing remote. Inter is optional. */
-    --font-interface: inter, -apple-system, blinkmacsystemfont, "SF Pro Text", "Segoe UI", roboto, helvetica, arial, sans-serif;
+    /* Fonts: nothing remote. Apple system faces first; Gambetta and Public Sans
+       elsewhere when loaded by a font plugin (see README), then system fallbacks. */
+    --nc-font-heading: ui-serif, "New York", gambetta, georgia, serif;
+    --font-interface: -apple-system, blinkmacsystemfont, "SF Pro Text", "Public Sans", "Segoe UI", roboto, sans-serif;
     --font-text: var(--font-interface);
-    --font-monospace: "SF Mono", sfmono-regular, ui-monospace, menlo, consolas, "Courier New", monospace;
+    --font-monospace: ui-monospace, "SF Mono", sfmono-regular, menlo, consolas, "Courier New", monospace;
     --font-ui-small: 13px;
     --font-ui-medium: 14px;
     --font-ui-large: 16px;
@@ -203,17 +207,21 @@ body {
     --bold-weight: 600;
     --bold-color: var(--nc-text);
     --italic-color: var(--nc-text);
+    --h1-font: var(--nc-font-heading);
     --h1-size: var(--nc-h1-size);
-    --h1-weight: 700;
-    --h1-line-height: 1.15;
+    --h1-weight: 400;
+    --h1-line-height: 1.2;
+    --h2-font: var(--nc-font-heading);
     --h2-size: var(--nc-h2-size);
-    --h2-weight: 600;
+    --h2-weight: 400;
     --h2-line-height: 1.3;
+    --h3-font: var(--nc-font-heading);
     --h3-size: var(--nc-h3-size);
-    --h3-weight: 600;
+    --h3-weight: 400;
     --h3-line-height: 1.35;
     --h4-size: var(--nc-h4-size);
     --h4-weight: 600;
+    --h4-line-height: 1.4;
     --h5-size: 1em;
     --h5-weight: 600;
     --h6-size: 1em;
@@ -224,9 +232,10 @@ body {
     --h4-color: var(--nc-text);
     --h5-color: var(--nc-text);
     --h6-color: var(--nc-text);
+    --inline-title-font: var(--nc-font-heading);
     --inline-title-size: var(--nc-h1-size);
-    --inline-title-weight: 700;
-    --inline-title-line-height: 1.15;
+    --inline-title-weight: 400;
+    --inline-title-line-height: 1.2;
     --inline-title-color: var(--nc-text);
 }
 
@@ -236,18 +245,6 @@ body {
 .markdown-rendered h3,
 .markdown-rendered h4 {
     margin-block: var(--nc-h-space-above) var(--nc-h-space-below);
-}
-
-.markdown-rendered h1 {
-    letter-spacing: -0.02em;
-}
-
-.markdown-rendered h2 {
-    letter-spacing: -0.01em;
-}
-
-.inline-title {
-    letter-spacing: -0.02em;
 }
 
 /* ==========================================================================
@@ -446,7 +443,7 @@ kbd {
 
 body {
     --code-background: var(--nc-codeblock-bg);
-    --code-size: 0.85em;
+    --code-size: var(--nc-code-size);
     --code-normal: var(--nc-text);
     --code-comment: var(--nc-syn-comment);
     --code-function: var(--nc-syn-function);
@@ -473,7 +470,7 @@ body {
 /* Fenced code block */
 .markdown-rendered pre {
     padding: 16px 20px;
-    line-height: 1.6;
+    line-height: 1.5;
     background-color: var(--nc-codeblock-bg);
     border: 1px solid var(--nc-border);
     border-radius: var(--nc-radius);
@@ -822,8 +819,8 @@ body {
     --table-header-weight: 600;
     --table-header-size: 0.95em;
     --table-header-color: var(--nc-table-header-text);
-    --table-text-size: 95%;
-    --table-line-height: 1.5;
+    --table-text-size: var(--nc-table-size);
+    --table-line-height: 1.45;
     --table-text-color: inherit;
     --table-cell-vertical-alignment: top;
     --table-column-first-border-width: 1px;
