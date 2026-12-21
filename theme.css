@@ -156,9 +156,6 @@ body {
     /* Fonts: nothing remote. Apple system faces first; Gambetta and Public Sans
        elsewhere when loaded by a font plugin (see README), then system fallbacks. */
     --nc-font-heading: ui-serif, "New York", gambetta, georgia, serif;
-    --font-interface: -apple-system, blinkmacsystemfont, "SF Pro Text", "Public Sans", "Segoe UI", roboto, sans-serif;
-    --font-text: var(--font-interface);
-    --font-monospace: ui-monospace, "SF Mono", sfmono-regular, menlo, consolas, "Courier New", monospace;
     --font-ui-small: 13px;
     --font-ui-medium: 14px;
     --font-ui-large: 16px;
