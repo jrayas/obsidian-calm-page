@@ -139,13 +139,12 @@ body {
     --nc-h2-size: 1.375em;
     --nc-h3-size: 1.125em;
     --nc-h4-size: 1em;
-    --nc-h-space-above: 1.6em;
+    --nc-h-space-above: 1.3em;
     --nc-h-space-below: 0.35em;
     --nc-radius: 6px;
     --nc-radius-lg: 10px;
     --nc-row-height: 28px;
     --nc-table-size: 0.9375em;
-    --nc-code-size: 0.9em;
     --nc-transition: 120ms ease;
 }
 
@@ -245,6 +244,20 @@ body {
 .markdown-rendered h3,
 .markdown-rendered h4 {
     margin-block: var(--nc-h-space-above) var(--nc-h-space-below);
+}
+
+/* Letter spacing: slightly tight serif headings, normal body. Values estimated from the Claude Doc specimen. */
+.markdown-rendered h1,
+.HyperMD-header-1,
+.inline-title {
+    letter-spacing: -0.02em;
+}
+
+.markdown-rendered h2,
+.markdown-rendered h3,
+.HyperMD-header-2,
+.HyperMD-header-3 {
+    letter-spacing: -0.01em;
 }
 
 /* ==========================================================================
@@ -443,7 +456,6 @@ kbd {
 
 body {
     --code-background: var(--nc-codeblock-bg);
-    --code-size: var(--nc-code-size);
     --code-normal: var(--nc-text);
     --code-comment: var(--nc-syn-comment);
     --code-function: var(--nc-syn-function);
@@ -470,7 +482,6 @@ body {
 /* Fenced code block */
 .markdown-rendered pre {
     padding: 16px 20px;
-    line-height: 1.5;
     background-color: var(--nc-codeblock-bg);
     border: 1px solid var(--nc-border);
     border-radius: var(--nc-radius);
