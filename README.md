@@ -54,6 +54,8 @@ Copy only `theme.css` to `<vault>/.obsidian/snippets/calm-page.css`, then Settin
 - Leave "Show inline title" off if your notes already start with an H1 (or uncomment the clutter-removal block at the end of `theme.css`).
 
 ## Fonts
+
+The optional Calm Page Companion plugin can choose heading, body and code font stacks without editing the theme. It uses `--nc-font-heading`, and from 1.0.8 the `cp-font-body` and `cp-font-code` body classes with `--nc-font-body` and `--nc-font-code`. With the plugin off, nothing changes.
 Headings H1–H3 (and the inline title) use a serif, everything else a sans, and code a monospace. The theme loads nothing from the internet, so each font list falls back in order:
 
 | Role | Mac | Other devices (when loaded) | Fallback |

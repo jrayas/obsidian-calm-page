@@ -269,6 +269,16 @@ body.cp-hide-inline-title .inline-title {
 
 /* stylelint-enable selector-class-pattern */
 
+/* Set by the Calm Page Companion plugin only when a body or code font is chosen. With neither class,
+   Obsidian's own font settings apply untouched. Obsidian's own font choice in Appearance still wins. */
+body.cp-font-body {
+    --font-text-theme: var(--nc-font-body);
+}
+
+body.cp-font-code {
+    --font-monospace-theme: var(--nc-font-code);
+}
+
 /* ==========================================================================
    4. Note page
    ========================================================================== */
