@@ -1,6 +1,6 @@
 {
   "name": "calm-page",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": true,
   "description": "A calm, light-first, Notion-style theme for Obsidian.",
   "scripts": {
